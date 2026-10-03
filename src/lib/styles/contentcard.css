@@ -119,8 +119,8 @@ Beginning of the LIVING SPACES div
     width: max(48rem, 40.1vw);
     height: auto;
     border: max(.5rem, .4vw) solid var(--SoftRed);
-    z-index: 1;
-    top: -28.05rem;
+    z-index: 2;
+    top: min(-28.05rem, -23.35vw);
     transition: border 0.5s ease-in-out;
 }
 
@@ -238,7 +238,7 @@ Beginning of the LIVING SPACES div
     top: min(-172.8rem, -144vw);
     height: max(28.5rem, 23.7vw);
     width: max(28.5rem, 23.7vw);
-    left: max(9.2rem, 7.6vw);
+    left: max(9.2rem, 8.3vw);
     border-bottom: max(7px, .3vw) solid var(--EngineOrange);
     border-left: max(3px, .1vw) solid var(--EngineOrange);
     transform: scaleY(.36842105263157894736842105263158);
@@ -248,8 +248,8 @@ Beginning of the LIVING SPACES div
 .LineGraphJS {
     position: relative;
     display: block;
-    top: -193rem;
-    left: 13rem;
+    top: min(-193rem, -160.8vw);
+    left: max(13rem, 10.8vw);
 }
 
 /*
@@ -267,7 +267,8 @@ Beginning of the SLEEPLESS NIGHT div
 }
 
 .SN_Gif_Container {
-    height: 28rem;
+    height: max(28rem, 23.3vw);
+    width: max(46rem, 38.3vw);
     z-index: 6;
 }
 
@@ -295,18 +296,20 @@ Beginning of the SLEEPLESS NIGHT div
     left: max(1rem, .9vw);
     border: max(.5rem, .4vw) solid var(--BrightYellow); 
     transition: border 0.5s ease-in-out;
-    top: -27rem;
+    top: min(-27rem, -22.5vw);
     z-index: 7;
 }
 
 .SleeplessNight {
+    position: relative;
+    display: block;
     text-decoration: none;
+    left: max(12rem, 10vw);
 }
 
 .Sleepless {
     position: relative;
     display: block;
-    left: max(12rem, 10vw);
     top: min(-42.5rem, -35.4vw);
     font-family: 'Title';
     font-size: max(200px, 10.4vw);
@@ -319,7 +322,6 @@ Beginning of the SLEEPLESS NIGHT div
 .Night {
     position: relative;
     display: block;
-    left: max(12rem, 10vw);
     top: min(-60.5rem, -50.5vw);
     font-family: 'Title';
     font-size: max(200px, 10.4vw);
@@ -360,8 +362,8 @@ CHEVRON div
 .MainChevronContainer {
     position: relative;
     display: block;
-    top: min(-96.7rem, -75vw);
-    height: 4.7rem;
+    top: min(-96.7rem, -80.5vw);
+    height: max(4.7rem, 3.9vw);
     width: max(100rem, 83.3vw);
     margin-left: auto;
     overflow: hidden;
@@ -473,7 +475,7 @@ CHEVRON div END
 .Planet {
     position: relative;
     display: block;
-    top: -163.2rem;
+    top: min(-163.2rem, -135.936vw);
     margin-left: auto;
     right: max(1.8rem, 1.6vw);
     width: max(24.4rem, 20.3%);

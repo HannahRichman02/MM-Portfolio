@@ -25,7 +25,7 @@ HEADER div
     font-size: max(35px, 1.25vw);
     text-decoration: none;
     justify-content: center;
-    top: .7rem;
+    top: max(.7rem, .6vw);
     background-color: var(--GrungeGreen);
     border: 5px solid var(--GrungeGreen);
     border-radius: 20px;
@@ -52,38 +52,38 @@ TITLE Div
     position: relative;
     display: block;
     background-color: var(--SoftRed);
-    top: -9.7rem;
-    height: 29.5rem;
+    top: min(-9.7rem, -8.1vw);
+    height: max(29.5rem, 24.6vw);
 }
 
 .TitleSleepless {
     position: relative;
     display: block;
     font-family: 'Title';
-    font-size: 161px;
+    font-size: max(161px, 8.4vw);
     color: var(--DeepBrown);
     transform: scaleY(2);
-    top: 1.5rem;
+    top: max(1.5rem, 1.2vw);
 }
 
 .TitleNight {
     position: relative;
     display: block;
     font-family: 'Title';
-    font-size: 161px;
+    font-size: max(161px, 8.4vw);
     color: var(--DeepBrown);
     transform: scaleY(2);
-    top: -6rem;
+    top: min(-6rem, -5vw);
 }
 
 .TopDeco {
     position: relative;
     display: block;
     margin-left: auto;
-    right: 1rem;
-    width: 52.5rem;
+    right: max(1rem, .8vw);
+    width: max(52.5rem, 43.7vw);
     height: auto;
-    top: -30.5rem;
+    top: min(-30.5rem, -25.4vw);
     transform: scaleY(.87)
 }
 
@@ -96,19 +96,19 @@ VIDEO Div
 .VideoMain {
     position: relative;
     display: block;
-    height: 58.5rem;
+    height: max(58.5rem, 48.7vw);
     overflow: hidden;
-    top: -9.7rem;
+    top: min(-9.7rem, -8.1vw);
 }
 
 .VidPlaceholder {
     position: relative;
     display: block;
-    width: 100rem;
+    width: max(100rem, 83.3vw);
     margin-left: auto;
     margin-right: auto;
-    right: 1rem;
-    top: .5rem;
+    right: max(1rem, .8vw);
+    top: max(.5rem, .4vw);
 }
 
 .MainVideo {
@@ -121,18 +121,18 @@ VIDEO Div
     width: 100%;
     height: auto;
     border: 8px solid var(--GrungeGreen);
-    top: .5rem;
+    top: max(.5rem, .4vw);
     object-fit: cover;
 }
 
 .SNChevronRight {
     position: relative;
     display: block;
-    width: 80rem;
+    width: max(80rem, 66.6vw);
     height: auto;
     transform: rotate(90deg);
-    top: -21rem;
-    right: 35.5rem;
+    top: min(-21rem, 17.5vw);
+    right: max(35.5rem, 29.6vw);
 }
 
 /*
@@ -144,9 +144,9 @@ CHEVRON div LEFT
 .ChevronLeft {
     position: relative;
     display: block;
-    top: -27.5rem;
-    height: 6rem;
-    right: 45.8rem;
+    top: min(-27.5rem, -22.9vw);
+    height: max(6rem, 5vw);
+    right: max(45.8rem, 38.1vw);
     margin-right: auto;
     width: max(100rem, 83.3vw);
     overflow: hidden;
@@ -185,9 +185,9 @@ CHEVRON div RIGHT
 .ChevronRight {
     position: relative;
     display: block;
-    top: -27.5rem;
-    height: 6rem;
-    left: 44.8rem;
+    top: min(-27.5rem, -22.9vw);
+    height: max(6rem, 5vw);
+    left: max(44.8rem, 37.2vw);
     margin-left: auto;
     width: max(100rem, 83.3vw);
     overflow: hidden;
@@ -226,36 +226,35 @@ DESCRIPTION Div
 .DescriptionSN {
     position: relative;
     display: block;
-    top: -10.4rem;
-    height: 52.6rem;
+    top: min(-10.4rem, -8.7vw);
+    height: max(52.6rem, 43.8vw);
 }
 
 .MidDeco {
     position: relative;
     display: block;
-    width: 1900px;
+    width: max(1900px, 98.9vw);
     height: auto;
 }
 
 .ProjectDesc {
     position: relative;
     display: block;
-    top: -43rem;
-    left: 9rem;
+    top: min(-43rem, -35.8vw);
+    left: max(9rem, 7.5vw);
     font-family: 'Paragraph';
-    font-size: 41px;
+    font-size: max(41px, 2.1vw);
     color: var(--GrungeGreen);
 }
 
 .Calendar {
     position: relative;
     display: flex;
-    background-color: aqua;
-    height: 14.5rem;
-    width: 39rem;
+    height: max(14.5rem, 12.1vw);
+    width: max(39rem, 32.5vw);
     margin-left: auto;
-    top: -72rem;
-    right: 2.7rem;
+    top: min(-72rem, -60vw);
+    right: max(2.7rem, 2.2vw);
     font-family: 'Title';
 }
 
@@ -275,13 +274,13 @@ CLOCK Div
 .Clock {
     position: relative;
     display: flex;
-    height: 11rem;
-    width: 40rem;
+    height: max(11rem, 9.1vw);
+    width: max(41.5rem, 34.6vw);
     margin-left: auto;
-    top: -70.8rem;
-    right: 2.2rem;
+    top: min(-70.8rem, -60vw);
+    right: max(2.2rem, 1.8vw);
     font-family: 'Paragraph';
-    font-size: 10rem;
+    font-size: max(9.6rem, 8vw);
     color: var(--SoftRed);
     transform: scaleY(1.4);
 }
@@ -296,10 +295,10 @@ END CLOCK Div
     position: relative;
     display: block;
     font-family: 'Title';
-    font-size: 90px;
+    font-size: max(90px, 4.7vw);
     color: var(--GrungeYellow);
-    top: -73.5rem;
-    left: 1rem;
+    top: min(-73.5rem, -61.2vw);
+    left: max(1rem, .8vw);
     transform: scaleY(2.9);
 }
 
@@ -313,14 +312,14 @@ GALLERY Div
     position: relative;
     display: block;
     background-color: var(--GrungeGreen);
-    height: 22rem;
-    top: -76rem;
+    height: max(22rem, 18.3vw);
+    top: min(-76rem, -63.3vw);
     margin: 0;
     overflow: hidden;
 }
 
 .GalleryTrack img {
-    width: 35rem;
+    width: max(35rem, 29.2vw);
     height: auto;
 }
 
@@ -333,26 +332,26 @@ GALLERY Div
     scroll-behavior: smooth;
     scroll-snap-type: x mandatory;
     scrollbar-width: none;
-    top: 1rem;
-    left: 5rem;
-    width: 109rem;
+    top: max(1rem, .8vw);
+    left: max(5rem, 4.2vw);
+    width: max(109rem, 90.8vw);
 }
 
 .GalleryTrack img:nth-child(1n+1) {
     position: relative;
-    left: 2rem;
+    left: max(2rem, 1.6vw);
 }
 
 .GalleryTrack img:nth-child(3n+1) {
     position: relative;
     scroll-snap-align: start;
-    left: 2rem;
+    left: max(2rem, 1.6vw);
 }
 
 .GalleryTrack::scroll-button(left) {
     content:"◀";
     position: absolute;
-    left: 10px;
+    left: max(10px, .5vw);
     top: 50%;
     transform: translateY(-50%);
     background: var(--DeepBrown);
@@ -362,13 +361,13 @@ GALLERY Div
     border-radius: 10px;
     z-index: 2;
     cursor: pointer;
-    height: 10rem;
+    height: max(10rem, 8.3vw);
 }
 
 .GalleryTrack::scroll-button(right) {
     content:"▶";
     position: absolute;
-    right: 1.5rem;
+    right: max(1.5rem, 1.2vw);
     top: 50%;
     transform: translateY(-50%);
     background: var(--DeepBrown);
@@ -378,7 +377,7 @@ GALLERY Div
     border-radius: 10px;
     z-index: 2;
     cursor: pointer;
-    height: 10rem;
+    height: max(10rem, 8.3vw);
 
 }
 
@@ -401,15 +400,15 @@ FOOTER Div
 .SNFooter {
     position: relative;
     display: block;
-    height: 12rem;
+    height: max(12rem, 10vw);
     overflow: hidden;
-    top: 12rem;
+    top: max(12rem, 10vw);
 }
 
 .BotDeco {
     position: relative;
     display: block;
-    width: 60rem;
+    width: max(60rem, 50vw);
     height: auto;
 }
 
@@ -418,7 +417,7 @@ FOOTER Div
     display: inline-block;
     font-size: max(47px, 2.5vw);
     margin-left: auto;
-    left: 60.2rem;
+    left: max(60.2rem, 50.1vw);
     background-color: var(--GrungeYellow);
     color: var(--DeepBrown);
     font-family: 'Paragraph';
@@ -426,9 +425,9 @@ FOOTER Div
     border-radius: 20px;
     padding: max(15px, .5vw);
     text-decoration: none;
-    width: 26rem;
+    width: max(26rem, 21.7vw);
     text-align: center;
-    top: -10.5rem;
+    top: min(-10.5rem, -8.7vw);
 }
 
 .GTT2:hover {
@@ -441,7 +440,7 @@ FOOTER Div
     display: inline-block;
     font-size: max(40px, 1.7vw);
     margin-left: auto;
-    left: 60.4rem;
+    left: max(60.4rem, 50.3vw);
     background-color: var(--GrungeYellow);
     color: var(--DeepBrown);
     font-family: 'Paragraph';
@@ -451,7 +450,7 @@ FOOTER Div
     width: max(27rem, 22.5vw);
     text-align: center;
     padding: max(14px, 1vw);
-    top: -10.7rem;
+    top: min(-10.7rem, 8.9vw);
 }
 
 .RTH2:hover {
@@ -466,6 +465,6 @@ FOOTER Div
     font-size: max(60px, 3.1vw);
     color: var(--GrungeGreen);
     text-align: right;
-    right: 1.5rem;
-    top: -14rem;
+    right: max(1.5rem, 1.2vw);
+    top: min(-14rem, -11.7vw);
 }
