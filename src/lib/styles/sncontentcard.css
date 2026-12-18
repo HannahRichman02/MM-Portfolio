@@ -1,6 +1,6 @@
 body {
     background-color: var(--DeepBrown);
-    width: 1920px;
+    width: max(1920px, 100vw);
     margin: 0;
     padding: 0;
     overflow: hidden;
@@ -44,6 +44,17 @@ HEADER div
 
 /*
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+FULL Div
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+*/
+
+.SNFull {
+    height: max(204rem, 169.92vw);
+    overflow: hidden;
+}
+
+/*
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 TITLE Div
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 */
@@ -53,7 +64,7 @@ TITLE Div
     display: block;
     background-color: var(--SoftRed);
     top: min(-9.7rem, -8.1vw);
-    height: max(29.5rem, 24.6vw);
+    height: max(23rem, 19.2vw);
 }
 
 .TitleSleepless {
@@ -62,8 +73,7 @@ TITLE Div
     font-family: 'Title';
     font-size: max(161px, 8.4vw);
     color: var(--DeepBrown);
-    transform: scaleY(2);
-    top: max(1.5rem, 1.2vw);
+    transform: scaleY(1.5);
 }
 
 .TitleNight {
@@ -72,8 +82,8 @@ TITLE Div
     font-family: 'Title';
     font-size: max(161px, 8.4vw);
     color: var(--DeepBrown);
-    transform: scaleY(2);
-    top: min(-6rem, -5vw);
+    transform: scaleY(1.5);
+    top: min(-11rem, -9.2vw);
 }
 
 .TopDeco {
@@ -83,8 +93,8 @@ TITLE Div
     right: max(1rem, .8vw);
     width: max(52.5rem, 43.7vw);
     height: auto;
-    top: min(-30.5rem, -25.4vw);
-    transform: scaleY(.87)
+    top: min(-35.4rem, -29.5vw);
+    transform: scaleY(.67)
 }
 
 /*
@@ -101,28 +111,22 @@ VIDEO Div
     top: min(-9.7rem, -8.1vw);
 }
 
-.VidPlaceholder {
-    position: relative;
-    display: block;
-    width: max(100rem, 83.3vw);
-    margin-left: auto;
-    margin-right: auto;
-    right: max(1rem, .8vw);
-    top: max(.5rem, .4vw);
-}
-
 .MainVideo {
+    display: block;
+    position: relative;
+    left: 9rem;
+    top: .7rem;
     border: 8px solid var(--GrungeGreen);
+    width: 100rem;
+    height: 56rem;
+    padding: 0;
 }
 
-.PicPlaceholder {
-    position: relative;
+.MainVideo iframe {
     display: block;
     width: 100%;
-    height: auto;
-    border: 8px solid var(--GrungeGreen);
-    top: max(.5rem, .4vw);
-    object-fit: cover;
+    height: 100%s;
+    padding: 0;
 }
 
 .SNChevronRight {
@@ -222,7 +226,7 @@ CHEVRON div RIGHT
 DESCRIPTION Div
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 */
-
+/*
 .DescriptionSN {
     position: relative;
     display: block;
@@ -246,24 +250,148 @@ DESCRIPTION Div
     font-size: max(41px, 2.1vw);
     color: var(--GrungeGreen);
 }
+*/
+
+
+
+.SNBG {
+    position: relative;
+    display: block;
+    width: max(1920px, 100%);
+    height: auto;
+    right: max(.5rem, .4vw);
+    top: min(-10.5rem, -8.7vw);
+}
+
+.Sisyphus {
+    position: relative;
+    display: block;
+    width: max(53rem, 44.1vw);
+    height: auto;
+    top: min(-120rem, -100vw);
+    left: max(1rem, .8vw);
+    border: 5px solid var(--EngineOrange);
+}
+
+.EndlessPlight {
+    position: relative;
+    display: block;
+    width: max(30rem, 25vw);
+    height: auto;
+    top: clamp(-4810px, -125.5vw, -151rem);
+    margin-left: auto;
+    right: max(2rem, 1.5vw);
+    border: 5px solid var(--GrungeYellow);
+}
+
+.LateNight {
+    position: relative;
+    display: block;
+    width: max(30rem, 25vw);
+    height: auto;
+    top: clamp(-4750px, -124vw, -149rem);
+    margin-left: auto;
+    right: max(2rem, 1.5vw);
+    border: 5px solid var(--SoftRed);
+}
+
+.SNFirstParagraph {
+    position: relative;
+    display: block;
+    font-family: 'Paragraph';
+    font-size: max(31px, 1.61vw);
+    color: var(--GrungeGreen);
+    top: clamp(-5960px, -156vw, -187.3rem);
+    left: max(56.5rem, 47.1vw);
+}
+
+.DesignFramesTitle {
+    position: relative;
+    display: block;
+    font-family: 'Title';
+    font-size: max(115px, 6vw);
+    color: var(--GrungeYellow);
+    top: clamp(-6100px, -159vw, -191.5rem);
+    left: max(.5rem, .4vw);
+    transform: scaleY(2.1) scaleX(1.005);
+}
+
+.KO {
+    position: relative;
+    display: block;
+    width: max(27rem, 22.5vw);
+    height: auto;
+    top: min(-197rem, -163.1vw);
+    left: max(1rem, .8vw);
+    border: 5px solid var(--SoftRed);
+}
+
+.Grab {
+    position: relative;
+    display: block;
+    width: max(27rem, 22.5vw);
+    height: auto;
+    top: min(-212.8rem, -176.2vw);
+    left: max(29.5rem, 24.6vw);
+    border: 5px solid var(--GrungeGreen);
+}
+
+.DFClock {
+    position: relative;
+    display: block;
+    width: max(27rem, 22.5vw);
+    height: auto;
+    top: min(-212rem, -175.6vw);
+    left: max(1rem, .8vw);
+    border: 5px solid var(--GrungeYellow);
+}
+
+.MicDrop {
+    position: relative;
+    display: block;
+    width: max(27rem, 22.5vw);
+    height: auto;
+    top: min(-227.8rem, -188.744vw);
+    left: max(29.5rem, 24.6vw);
+    border: 5px solid var(--EngineOrange);
+}
+
+.DFSN {
+    position: relative;
+    display: block;
+    width: max(44rem, 36.6vw);
+    height: auto;
+    top: clamp(-8240px, -215.6vw, -260rem);
+    margin-left: auto;
+    right: max(1rem, .8vw);
+    border: 5px solid var(--GrungeGreen);
+}
+
+.DarkFright {
+    position: relative;
+    display: block;
+    width: max(44rem, 36.6vw);
+    height: auto;
+    top: clamp(-8200px, -214.7vw, -259rem);
+    margin-left: auto;
+    right: max(1rem, .8vw);
+    border: 5px solid var(--EngineOrange);
+}
 
 .Calendar {
+    background-color: var(--DeepBrown);
     position: relative;
     display: flex;
-    height: max(14.5rem, 12.1vw);
-    width: max(39rem, 32.5vw);
-    margin-left: auto;
-    top: min(-72rem, -60vw);
-    right: max(2.7rem, 2.2vw);
+    height: max(18rem, 15vw);
+    width: max(28rem, 23.3vw);
+    top: min(-277.5rem, -229.5vw);
+    left: max(46rem, 38.3vw);
     font-family: 'Title';
 }
 
 .weekdays span {
     display: none;
 }
-
-
-
 
 /*
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -276,30 +404,12 @@ CLOCK Div
     display: flex;
     height: max(11rem, 9.1vw);
     width: max(41.5rem, 34.6vw);
-    margin-left: auto;
-    top: min(-70.8rem, -60vw);
-    right: max(2.2rem, 1.8vw);
+    top: min(-287.5rem, -238vw);
+    left: max(1rem, .8vw);
     font-family: 'Paragraph';
     font-size: max(9.6rem, 8vw);
-    color: var(--SoftRed);
+    color: var(--EngineOrange);
     transform: scaleY(1.4);
-}
-
-/*
--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-END CLOCK Div
--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-*/
-
-.DesignFramesTitle {
-    position: relative;
-    display: block;
-    font-family: 'Title';
-    font-size: max(90px, 4.7vw);
-    color: var(--GrungeYellow);
-    top: min(-73.5rem, -61.2vw);
-    left: max(1rem, .8vw);
-    transform: scaleY(2.9);
 }
 
 /*
@@ -307,7 +417,7 @@ END CLOCK Div
 GALLERY Div
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 */
-
+/*
 .Gallery {
     position: relative;
     display: block;
@@ -390,7 +500,7 @@ GALLERY Div
     background: var(--GrungeGreen);
     color: var(--DeepBrown);
 }
-
+*/
 /*
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 FOOTER Div
@@ -400,71 +510,63 @@ FOOTER Div
 .SNFooter {
     position: relative;
     display: block;
-    height: max(12rem, 10vw);
-    overflow: hidden;
-    top: max(12rem, 10vw);
+    top: clamp(-9080px, -237.7vw, -287rem);
 }
 
-.BotDeco {
-    position: relative;
-    display: block;
-    width: max(60rem, 50vw);
-    height: auto;
-}
-
-.GTT2 {
+.SleeplessNightGTT {
     position: relative;
     display: inline-block;
-    font-size: max(47px, 2.5vw);
+    font-size: max(36px, 1.87vw);
     margin-left: auto;
-    left: max(60.2rem, 50.1vw);
+    left: max(70.5rem, 58.7vw);
     background-color: var(--GrungeYellow);
     color: var(--DeepBrown);
     font-family: 'Paragraph';
     border: 5px solid var(--GrungeYellow);
     border-radius: 20px;
-    padding: max(15px, .5vw);
+    padding: max(3rem, 2.5vw);
+    padding-top: max(6px, .3vw);
+    padding-bottom: max(6px, .3vw);
     text-decoration: none;
-    width: max(26rem, 21.7vw);
     text-align: center;
-    top: min(-10.5rem, -8.7vw);
 }
 
-.GTT2:hover {
+.SleeplessNightGTT:hover {
     background-color: var(--DeepBrown);
     color: var(--GrungeYellow);
 }
 
-.RTH2 {
+.SNRTH {
     position: relative;
     display: inline-block;
-    font-size: max(40px, 1.7vw);
+    font-size: max(33px, 1.72vw);
     margin-left: auto;
-    left: max(60.4rem, 50.3vw);
+    left: max(71rem, 59.1vw);
     background-color: var(--GrungeYellow);
     color: var(--DeepBrown);
     font-family: 'Paragraph';
     border: 5px solid var(--GrungeYellow);
     border-radius: 20px;
     text-decoration: none;
-    width: max(27rem, 22.5vw);
     text-align: center;
-    padding: max(14px, 1vw);
-    top: min(-10.7rem, 8.9vw);
+    padding: max(1.6rem, 1.3vw);
+    padding-top: max(7px, .35vw);
+    padding-bottom: max(7px, .35vw);
 }
 
-.RTH2:hover {
+.SNRTH:hover {
     background-color: var(--DeepBrown);
     color: var(--GrungeYellow);
 }
 
-.Email2 {
+.SNEmail {
     position: relative;
     display: block;
     font-family: 'Paragraph';
-    font-size: max(60px, 3.1vw);
+    font-size: max(58px, 3vw);
     color: var(--GrungeGreen);
+    top: min(-3.5rem, -2.9vw);
+    line-height: 1.2;
     text-align: right;
     right: max(1.5rem, 1.2vw);
-    top: min(-14rem, -11.7vw);
 }

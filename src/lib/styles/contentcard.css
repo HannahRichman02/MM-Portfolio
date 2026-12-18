@@ -296,7 +296,7 @@ Beginning of the SLEEPLESS NIGHT div
     left: max(1rem, .9vw);
     border: max(.5rem, .4vw) solid var(--BrightYellow); 
     transition: border 0.5s ease-in-out;
-    top: min(-27rem, -22.5vw);
+    top: min(-27rem, -22.43vw);
     z-index: 7;
 }
 

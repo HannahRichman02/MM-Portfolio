@@ -125,7 +125,7 @@
 }
 
 #Contact_Section {
-    scroll-margin-top: 1180px;
+    scroll-margin-top: max(1180px, 61.42vw);
     width: 100%;
     height: auto; 
     overflow-anchor: auto;
